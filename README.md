@@ -89,13 +89,5 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
-  <img src="assets/footer-light.svg" width="100%" alt="To infinity and beyond">
+  <img src="assets/footer-light.svg" width="100%" alt="To infinity and beyond. The best way to predict the future is to invent it. Alan Kay. © 2026 Starglen, Nairobi, Kenya.">
 </picture>
-
-<div align="center">
-
-<sub>"First, solve the problem. Then, write the code." – John Johnson</sub>
-
-<sub>© 2026 Starglen | Nairobi, Kenya 🌍</sub>
-
-</div>
