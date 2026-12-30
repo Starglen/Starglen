@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="100%" alt="Starglen. I build software that notices.">
+  <img src="assets/header-light.svg" width="100%" alt="Hi, I’m Starglen. I just love coffee and building.">
 </picture>
 
 ## 🚀 Founder & C.E.O
