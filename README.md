@@ -89,5 +89,5 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
-  <img src="assets/footer-light.svg" width="100%" alt="To infinity and beyond. The best way to predict the future is to invent it. Alan Kay. © 2026 Starglen, Nairobi, Kenya.">
+  <img src="assets/footer-light.svg" width="100%" alt="To infinity and beyond. The best way to predict the future is to invent it. Alan Kay. © 2027 Starglen, Nairobi, Kenya.">
 </picture>
