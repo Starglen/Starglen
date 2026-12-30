@@ -1,10 +1,13 @@
-<img src="assets/hero.svg" width="100%" alt="Starglen. I build software that notices.">
-
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="100%" alt="Starglen. I build software that notices.">
+</picture>
 
 ## 🚀 Founder & C.E.O
 
 **Founder & C.E.O of [Cultidex.com](https://cultidex.com)** — building an AI-powered platform for modern agriculture.
+
+**Certified Full-Stack Developer**, from the database to the screen.
 
 ---
 
@@ -22,10 +25,10 @@
 
 ## 🎯 Learning Trajectory
 
-* 🤖 Large Language Models & Deep Learning 
-* 🎯 LLMOps & Advanced MLOps 
-* ☁️ Cloud-Native AI 
-
+* 🤖 **AI agents:** giving them real tools, real tasks, and a way to check their own work
+* 🧠 **Large language models:** deep learning, fine-tuning, retrieval and honest evaluation
+* 👁️ **Computer vision:** models that see what people miss
+* ⚙️ **LLMOps:** taking AI from a demo to something people can rely on every day
 
 ---
 
@@ -50,6 +53,7 @@
 
 ## 💻 Tech Stack
 
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge\&logo=python\&logoColor=ffdd54)
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge\&logo=javascript\&logoColor=%23F7DF1E)
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge\&logo=openjdk\&logoColor=white)
@@ -83,11 +87,12 @@
 ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge\&logo=Canva\&logoColor=white)
 ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge\&logo=adobe\&logoColor=white)
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
+  <img src="assets/footer-light.svg" width="100%" alt="To infinity and beyond">
+</picture>
 
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF9D,100:00BFFF&height=90&section=footer&text=To+Infinity+and+Beyond...&fontSize=18&fontAlignY=65&animation=twinkling&fontColor=ffffff" />
 
 <sub>"First, solve the problem. Then, write the code." – John Johnson</sub>
 
