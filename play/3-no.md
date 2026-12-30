@@ -1,6 +1,6 @@
 ## It was C.
 
-One front paw never quite touches the ground. Most people miss it.
+One front paw never quite touches the ground.
 
 ### Round 3 of 3
 
